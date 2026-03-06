@@ -11,15 +11,15 @@
 
     
     <button><a href="exercicio1.php">Exercicio 1</button>
-    <button><a href="exercicio2.php">Exercicio 2</a></button>
-    <button><a href="exercicio3.php">Exercicio 3</a></button>
-    <button><a href="exercicio4.php">Exercicio 4</a></button>
+    <button><a href="exercicio2.php">Exercicio 2</button>
+    <button><a href="exercicio3.php">Exercicio 3</button>
+    <button><a href="exercicio4.php">Exercicio 4</button>
     <button><a href="exercicio5.php">Exércicio 5</button>
-    <button><a href="exercicio6.php">Exércicio 6</a></button>
-    <button><a href="exercicio7.php">Exércicio 7</a></button>
+    <button><a href="exercicio6.php">Exércicio 6</button>
+    <button><a href="exercicio7.php">Exércicio 7</button>
     <button><a href="exercicio8.php">Exércicio 8</button>
     <button><a href="exercicio9.php">Exércicio 9</button>
-    <button><a href="exercicio10.php">Exércicio 10</button>
+    <button><a href="exercicio10.php">Exércicio 10</button><br>
     <button><a href="exercicio11.php">Exércicio 11</button>
     <button><a href="exercicio12.php">Exércicio 12</button>
     <button><a href="exercicio13.php">Exércicio 13</button>
@@ -29,7 +29,7 @@
     <button><a href="exercicio17.php">Exércicio 17</button>
     <button><a href="exercicio18.php">Exércicio 18</button>
     <button><a href="exercicio19.php">Exércicio 19</button>
-    <button><a href="exercicio20.php">Exércicio 20</button>
+    <button><a href="exercicio20.php">Exércicio 20</button><br>
     <button>Exércicio 21</button>
     <button>Exércicio 22</button>
     <button>Exércicio 23</button>
@@ -39,7 +39,7 @@
     <button>Exércicio 27</button>
     <button>Exércicio 28</button>
     <button>Exércicio 29</button>
-    <button>Exércicio 30</button>
+    <button>Exércicio 30</button><br>
     <button>Exércicio 31</button>
     <button>Exércicio 32</button>
     <button>Exércicio 33</button>

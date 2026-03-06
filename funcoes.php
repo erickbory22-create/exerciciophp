@@ -103,7 +103,7 @@
             }
     }
 
-    //06. VErifique se uma senha digitada é valida
+    //06. Verifique se uma senha digitada é valida
     function senhaValida($senha){
         $senhaBD = 123;
         if($senhaBD == $senha){
@@ -137,7 +137,7 @@
     function senhaLida($senha){
         $senhaBD = 123;
         if($senhaBD == $senha){
-            return "BEm vindo";
+            return "Bem vindo";
         }else{
             return "Senha";
         }
@@ -247,15 +247,45 @@
     //18.vetor e mostrar pares
     function vetorPar($vetor){
         for($i = 0; $i < 10; $i++){
-            if($vetor[$i] % 2 ==  0){
+            if((int)$vetor[$i] % 2 ==  0){
                 echo $vetor[$i];
             }
         }
     }
 
-    //19. matriz 
-    function matrizQuatro()
+    //19. matriz 4x4
+    function mostrarMatriz($matriz){
+        for($i=0; $i < 3; $i++){
+            for($j=0; $j < 3; $j++){
+                echo $matriz[$i][$j]."<br>";
+            }
+        }
+        
+    }
 
+    //20. matriz 3x3 e mostrar a diagonal principal
+    function diagonalPrincipal($matriz){
+        for($i = 0; $i < 3; $i++){
+            for($j = 0; $j < 3; $j++){
+                if($i == $j){
+                    echo $matriz[$i][$j]." ";
+                }
+            }
+            echo "<br>";
+        }
+    }
+
+    //21. matriz 4x4 e exibir maior linha
+    function linhaMaior($matriz){
+        for($j = 0; $i < 3; $i++){
+            for($j = 0; $j < 3; $i++){
+                
+            }
+               }
+    }
+            
+                
+                
 
 
       
